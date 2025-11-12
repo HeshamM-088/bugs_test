@@ -1,0 +1,34 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "nodemon api/index.js",
+    "test": "node api/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwt-encode": "^1.0.1",
+    "mongoose": "^8.19.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hager-Maged/project-backend.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hager-Maged/project-backend/issues"
+  },
+  "homepage": "https://github.com/Hager-Maged/project-backend#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
